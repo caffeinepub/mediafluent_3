@@ -1,0 +1,71 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T15:12:56.064Z",
+  "summary": "The implementation successfully delivers all 8 requirements for the MEDIAFLUENT YouTube Channel Marketplace landing page. All sections are present with proper content, structure, and functional contact links. The design applies a professional teal/emerald and gold color scheme avoiding default blue/purple. However, the WhatsApp link implementation uses 'https://wa.me/' instead of the specified 'whatsapp://send?phone=' protocol.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication integration and related infrastructure",
+      "reason": "BuildRequest explicitly lists 'User authentication or login system' as a non-goal, but the implementation includes InternetIdentityProvider, useInternetIdentity hook, useActor hook, and AuthClient integration throughout the codebase",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "Backend actor implementation with query client infrastructure",
+      "reason": "BuildRequest explicitly lists backend functionality as a non-goal, but implementation includes backend/main.mo actor, actor configuration, and React Query integration for backend communication",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "WhatsApp link uses 'https://wa.me/' protocol instead of specified 'whatsapp://send?phone=' protocol",
+      "reason": "REQ-1 and REQ-6 acceptance criteria explicitly specify 'whatsapp://send?phone=6289545224' but implementation uses 'https://wa.me/6289545224'",
+      "evidence": [
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/ContactSection.tsx"
+      ]
+    },
+    {
+      "description": "Caffeine.ai attribution with UTM tracking in footer",
+      "reason": "Footer includes promotional attribution link with UTM parameters that was not requested in the BuildRequest",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    },
+    {
+      "description": "Dynamic copyright year calculation instead of hardcoded 2026",
+      "reason": "Constraint explicitly requires 'Copyright year must be 2026' but Footer.tsx uses 'new Date().getFullYear()' which will display the current year, not 2026",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.92,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AboutSection.tsx",
+    "frontend/src/components/ContactSection.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/HowItWorksBuyers.tsx",
+    "frontend/src/components/HowItWorksSellers.tsx",
+    "frontend/src/components/WhyChooseSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

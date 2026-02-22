@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the complete landing page layout with all sections in sequence (Hero, About, Why Choose, How It Works for Buyers and Sellers, Contact, and Footer).",
+  "frontend/src/components/HeroSection.tsx": "Hero section component featuring the MEDIAFLUENT logo, headline, value propositions with checkmarks, and four CTA buttons (Buy Channel, Sell Channel, WhatsApp, Call Now) with background image and gradient overlay.",
+  "frontend/src/components/AboutSection.tsx": "About section component displaying MEDIAFLUENT's mission statement and marketplace description in a centered, clean layout.",
+  "frontend/src/components/WhyChooseSection.tsx": "Why Choose section component showcasing six key benefits in a responsive grid layout with checkmark icons and hover effects.",
+  "frontend/src/components/HowItWorksBuyers.tsx": "How It Works section for buyers displaying five numbered steps in a vertical layout with circular numbered badges.",
+  "frontend/src/components/HowItWorksSellers.tsx": "How It Works section for sellers displaying five numbered steps in a vertical layout with circular numbered badges.",
+  "frontend/src/components/ContactSection.tsx": "Contact section component featuring three contact methods (WhatsApp, Phone, Email) as interactive cards with icons and a quick response note.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright information, disclaimer text, policy links, and Caffeine.ai attribution with dynamic year and UTM tracking.",
+  "frontend/src/index.css": "Global styles defining a professional color system using OKLCH with deep teal/emerald primary colors for trust and warm gold/amber accents for CTAs, supporting both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom color tokens, Inter font family, enhanced shadows, and consistent border radius values for a cohesive design system."
+}

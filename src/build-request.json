@@ -1,0 +1,194 @@
+{
+  "kind": "build_request",
+  "title": "Create MEDIAFLUENT YouTube Channel Marketplace Landing Page",
+  "projectName": "MEDIAFLUENT",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create hero section with 'MEDIAFLUENT' branding, headline 'Buy & Sell YouTube Channels Safely & Transparently', subheadline explaining monetized channel buying/selling with verified listings and revenue proof, four key value propositions (Verified Revenue Proof, Safe Ownership Transfer, Direct WhatsApp Support, Transparent Commission), tagline 'Start Your Deal Today!', and four CTA buttons: 'Buy Channel', 'Sell Channel', 'Chat on WhatsApp' (linking to WhatsApp 6289545224), and 'Call Now' (linking to tel:6289545224)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "HERO SECTION MEDIAFLUENT",
+          "Buy & Sell YouTube Channels Safely & Transparently",
+          "Buttons: [ Buy Channel ] [ Sell Channel ] [ Chat on WhatsApp ] [ Call Now ]"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays MEDIAFLUENT branding prominently",
+        "All four value proposition checkmarks are visible",
+        "Four CTA buttons are present and functional",
+        "WhatsApp button links to whatsapp://send?phone=6289545224",
+        "Call Now button links to tel:6289545224"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create About section with heading 'About MEDIAFLUENT', description explaining MEDIAFLUENT as a trusted marketplace connecting buyers with sellers, ensuring smooth and transparent transactions, and mission statement about helping creators and investors grow digital assets safely and profitably",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🔷About MEDIAFLUENT",
+          "MEDIAFLUENT is a trusted marketplace for buying and selling YouTube channels",
+          "Our mission is to help creators and investors grow their digital assets safely and profitably"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About section displays with proper heading",
+        "Mission statement is clearly visible",
+        "Text describes marketplace purpose and value proposition"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create Why Choose section with heading 'Why Choose MEDIAFLUENT?' and six benefit points: '100% Verified Channel Details', 'Revenue & Analytics Screenshot Verification', 'Secure Channel Transfer Guidance', 'Transparent Commission Structure', 'Fast WhatsApp Support', and 'Professional Deal Handling', each with checkmark icon",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🔷 Why Choose MEDIAFLUENT?",
+          "✔ 100% Verified Channel Details",
+          "✔ Professional Deal Handling"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays all six benefits with checkmarks",
+        "Each benefit is clearly readable",
+        "Benefits are visually organized in a scannable format"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create How It Works section for buyers with heading 'HOW IT WORKS – FOR BUYERS' and five numbered steps: '1. Browse Available Channels', '2. Review Revenue & Analytics Proof', '3. Connect With Us on WhatsApp', '4. Confirm Deal & Make Secure Payment', '5. Complete Channel Ownership Transfer'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🔷 HOW IT WORKS – FOR BUYERS",
+          "1. Browse Available Channels",
+          "5. Complete Channel Ownership Transfer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Buyers process section displays with proper heading",
+        "All five steps are numbered and clearly visible",
+        "Steps are presented in logical sequential order"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create How It Works section for sellers with heading 'HOW IT WORKS – FOR SELLERS' and five numbered steps: '1. Submit Channel Information', '2. Provide Revenue & Analytics Proof', '3. We List Your Channel on MEDIAFLUENT', '4. Get Genuine Buyer Leads', '5. Receive Secure Payment'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🔷 HOW IT WORKS – FOR SELLERS",
+          "1. Submit Channel Information",
+          "5. Receive Secure Payment"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sellers process section displays with proper heading",
+        "All five steps are numbered and clearly visible",
+        "Steps are presented in logical sequential order"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create Contact section with heading 'Contact MEDIAFLUENT', subheading 'Have questions? Ready to buy or sell?', and three contact methods: WhatsApp link to 6289545224, phone link to 6289545224, and email link to bs5452631@gmail.com, with note 'We respond quickly on WhatsApp'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact MEDIAFLUENT",
+          "📱 WhatsApp: 6289545224",
+          "📞 Call: 6289545224",
+          "📧 Email: bs5452631@gmail.com",
+          "We respond quickly on WhatsApp"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section displays heading and subheading",
+        "WhatsApp contact links to whatsapp://send?phone=6289545224",
+        "Phone contact links to tel:6289545224",
+        "Email contact links to mailto:bs5452631@gmail.com",
+        "Response time note is visible"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create footer with copyright text 'MEDIAFLUENT © 2026 All Rights Reserved', disclaimer 'We operate as a YouTube channel marketplace and facilitate safe communication between buyers and sellers', and two links: 'Terms & Conditions' and 'Privacy Policy'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "MEDIAFLUENT © 2026 All Rights Reserved",
+          "We operate as a YouTube channel marketplace",
+          "Terms & Conditions | Privacy Policy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays copyright with year 2026",
+        "Disclaimer text is visible",
+        "Terms & Conditions and Privacy Policy links are present"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a professional, trust-focused design theme with a clean modern layout, sophisticated color palette conveying credibility and security (avoid blue and purple unless essential for branding), clear typography hierarchy for headings and body text, appropriate spacing between sections, and ensure all CTAs are visually prominent and accessible",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Design conveys trust and professionalism appropriate for financial marketplace",
+        "Color scheme is cohesive and avoids default blue/purple palette",
+        "Typography hierarchy clearly distinguishes headings, subheadings, and body text",
+        "CTA buttons stand out visually from surrounding content",
+        "Layout is clean with adequate whitespace between sections"
+      ]
+    }
+  ],
+  "constraints": [
+    "WhatsApp contact number must be 6289545224",
+    "Phone contact number must be 6289545224",
+    "Email contact must be bs5452631@gmail.com",
+    "Copyright year must be 2026",
+    "All contact links must be functional (WhatsApp, phone, email)"
+  ],
+  "nonGoals": [
+    "Backend functionality for channel listings database",
+    "User authentication or login system",
+    "Payment processing integration",
+    "Channel verification system implementation",
+    "Real-time chat or messaging features",
+    "Analytics dashboard",
+    "Admin panel for managing listings"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional MEDIAFLUENT logo with modern typography and trust-indicating design elements (mediafluent-logo.dim_400x100.png)",
+      "Hero section background image with professional marketplace aesthetic, subtle technology theme (hero-background.dim_1920x800.png)"
+    ],
+    "edits": []
+  }
+}

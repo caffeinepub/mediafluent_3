@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend entry point.",
+  "feature_evidence.json": "Feature evidence report documenting implemented features including hero section, about section, why choose section, how it works sections, contact section, and footer with high confidence mappings to source files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files describing component purposes, styling approach, and layout structure.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining a design system using OKLCH color space for light and dark modes with neutral grays and accent colors.",
+  "frontend/index.html": "HTML entry point with root div and module script loading main.tsx for the MEDIAFLUENT application.",
+  "frontend/src/App.tsx": "Root React component orchestrating the landing page by rendering all section components in sequence from hero to footer.",
+  "frontend/src/components/AboutSection.tsx": "About section component displaying MEDIAFLUENT's mission as a trusted YouTube channel marketplace with centered text layout.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with three interactive cards for WhatsApp, phone, and email communication methods using lucide-react icons.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright, disclaimer, policy links, and Caffeine.ai attribution including UTM tracking parameters.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image, gradient overlay, MEDIAFLUENT logo, headline, four value propositions with checkmarks, and four CTA buttons linking to WhatsApp and phone.",
+  "frontend/src/components/HowItWorksBuyers.tsx": "How It Works section for buyers displaying five numbered steps in card layout with circular numbered badges.",
+  "frontend/src/components/HowItWorksSellers.tsx": "How It Works section for sellers displaying five numbered steps in card layout with circular numbered badges.",
+  "frontend/src/components/WhyChooseSection.tsx": "Why Choose section showcasing six benefits in a two-column grid with checkmark icons and hover effects on cards.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and manages an authenticated or anonymous actor for backend communication, automatically invalidating and refetching dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context and hooks for ICP, managing login/logout state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom design tokens defining a teal/emerald primary color scheme with warm gold accents, supporting both light and dark modes using OKLCH color space.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and Internet Identity provider, then renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom OKLCH color system, Inter font family, container settings, animations, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project metadata describing MEDIAFLUENT as a YouTube channel marketplace with verified listings, secure transfers, and WhatsApp support, including architectural notes and existing feature definitions for landing page sections."
+}
